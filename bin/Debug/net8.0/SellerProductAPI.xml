@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>SellerProductAPI</name>
+    </assembly>
+    <members>
+        <member name="T:SellerProductAPI.Migrations.InitialCreate">
+            <inheritdoc />
+        </member>
+        <member name="M:SellerProductAPI.Migrations.InitialCreate.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:SellerProductAPI.Migrations.InitialCreate.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:SellerProductAPI.Migrations.InitialCreate.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:SellerProductAPI.Models.Entities.User">
+            <summary>
+            Represents both Admin and Seller accounts, differentiated by Role.
+            </summary>
+        </member>
+        <member name="T:SellerProductAPI.Models.Entities.UserSkill">
+            <summary>
+            Join entity for the many-to-many relationship between Seller (User) and Skill.
+            </summary>
+        </member>
+    </members>
+</doc>
